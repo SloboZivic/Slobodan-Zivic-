@@ -627,7 +627,7 @@ main p {
   .accordion-table .exhibit-detail td {
     display: block;
     padding-top: 20px;
-    padding-bottom: 40px;
+    padding-bottom: 32px;
   }
 
   .site-footer {
